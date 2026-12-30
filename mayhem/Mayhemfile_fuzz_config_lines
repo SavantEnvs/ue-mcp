@@ -1,0 +1,9 @@
+project: savantenvs/ue-mcp
+target: fuzz_config_lines
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_config_lines/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_config_lines
+    libfuzzer: true
+    timeout: 10

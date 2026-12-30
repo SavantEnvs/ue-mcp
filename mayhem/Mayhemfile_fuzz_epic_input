@@ -1,0 +1,9 @@
+project: savantenvs/ue-mcp
+target: fuzz_epic_input
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_epic_input/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_epic_input
+    libfuzzer: true
+    timeout: 10
